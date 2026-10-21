@@ -1,15 +1,9 @@
-⚡ 👋 Hi, I’m Randy
+Hi, I’m Randy!
 
-⚡ 👀 I’m a Full Stack Web Developer, mainly using Laravel and Vue.js to build dynamic and scalable web applications.
+⚡ 👀 I’m a **Senior PHP Developer with 5+ years of experience** in designing, developing, and maintaining web applications and APIs. Specialized in PHP, OOP, Symfony, and Laravel, I cover the entire backend development lifecycle, including architecture, REST and GraphQL APIs, SQL databases with Doctrine ORM, security, performance optimization, and Docker deployment.
 
-⚡ 🌱 I have solid experience with TypeScript, and I’m currently exploring Symfony, Nuxt.js, as well as improving my backend architecture and API security practices.
+⚡ 🌱 I have experience building business applications and SaaS platforms, from requirements analysis to production deployment, working with Agile/Scrum methodologies and international teams.
 
-⚡ 🐍 I also work with Python for automation and backend scripting, and I’m proficient with Docker Engine and Docker Compose for containerized development and deployment.
+⚡ 🐍 I also have a Full Stack background with Vue.js, Nuxt.js, and Node.js, along with experience in AI API integration, workflow automation, and a growing focus on hexagonal architecture and scalable backend systems.
 
-⚡ 💞️ I’m looking to collaborate on projects that enhance user experience and accessibility, ideally within a creative and forward-thinking development team.
-
-- 📫 How to reach me: You can contact me via [My official's web site](https://realporfolio.netlify.app/).
-
-⚡ 😄 Pronouns: He/Him
-
-⚡ Fun fact: I love reading mangas, playing video games, and listening to music.
+⚡ 💞️ I’m looking to collaborate on challenging projects with creative, forward-thinking teams, where I can contribute my backend expertise and build secure, high-performance, and maintainable applications.
